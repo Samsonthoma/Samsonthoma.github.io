@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AirTouch: Gesture Control</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+      box-shadow: 0 4px 24px rgba(15, 23, 42, 0.05);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.85rem;
+      color: var(--text);
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.2rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+      color: #0f172a;
+    }
+    .meta {
+      background: #f1f5f9;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — AirTouch: Gesture Control</h1>
+    <div class="meta">
+      <div><strong>Effective Date:</strong> December 11, 2026</div>
+      <div><strong>Application ID:</strong> <code>sam.air.touch</code></div>
+      <div><strong>Contact Email:</strong> <a href="mailto:samsonthomasminithomas@gmail.com">samsonthomasminithomas@gmail.com</a></div>
+    </div>
+
+    <h2>1. Overview</h2>
+    <p>
+      AirTouch ("we", "our", or "the app") is a system-wide gesture and touchless hand-tracking controller for Android.
+      AirTouch is engineered to operate <strong>100% offline on your device</strong>: it requires no user account,
+      contains no advertising or third-party analytics SDKs, and does not declare the Android <code>INTERNET</code> permission.
+      We do not collect, transmit, sell, or share any personal information, camera images, biometric identifiers, or screen content.
+    </p>
+
+    <h2>2. Information Processed Locally on Your Device</h2>
+    <ul>
+      <li><strong>Settings &amp; Gesture Mappings:</strong> Control mode (<code>Touch Pad</code> or <code>Air Gesture</code>), cursor speed, scroll/zoom sensitivity, custom labels, and Restricted-Screen Guard selections are stored strictly on-device in Android <code>DataStore</code>.</li>
+      <li><strong>Offline AI Weights:</strong> If you use the <em>Teach AI Your Gesture</em> recorder, updated <code>TinyMLP</code> neural model weights and training session counts are saved locally on your device and can be reset to factory defaults at any time.</li>
+      <li><strong>Camera Frames (Volatile Memory Only):</strong> When <strong>Air Gesture</strong> mode is active, front-camera frames are analyzed transiently in memory to track hand movement and classify gestures offline. Frames are never saved, recorded, used for facial recognition, or sent off your device.</li>
+      <li><strong>Installed Apps List:</strong> AirTouch uses scoped launcher visibility (<code>&lt;queries&gt;</code>) to display launchable apps installed on your phone so you can choose apps to protect with the Restricted-Screen Guard.</li>
+      <li><strong>Accelerometer Sensor:</strong> Used strictly in memory when Shake-to-Pause is enabled to toggle gesture pause state.</li>
+    </ul>
+
+    <h2>3. Android Permissions &amp; AccessibilityService Disclosure</h2>
+    <ul>
+      <li><strong>AccessibilityService (<code>BIND_ACCESSIBILITY_SERVICE</code>):</strong> Used exclusively to dispatch user-initiated taps, double-taps, long-presses, drags, scrolls, pinch-to-zoom gestures, and navigation actions (Back, Home, Recents, Notifications, Quick Settings). It checks only the active foreground app package name in memory for the Restricted-Screen Guard and explicitly disables screen content reading (<code>android:canRetrieveWindowContent="false"</code>)—meaning AirTouch never reads passwords, messages, or screen text.</li>
+      <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Renders the floating virtual cursor, HUD pill, and touch pad overlay.</li>
+      <li><strong>Camera (<code>CAMERA</code>, Optional):</strong> Used solely while Air Gesture mode is enabled for offline hand tracking.</li>
+      <li><strong>Modify System Settings (<code>WRITE_SETTINGS</code>, Optional):</strong> Used only when a gesture triggers screen brightness adjustments.</li>
+      <li><strong>Notifications &amp; Foreground Services:</strong> Keeps the background controller notification visible with quick Pause/Resume and Stop controls.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Your Choices</h2>
+    <p>
+      All preferences and learned AI weights remain strictly on your device. You can reset custom mappings or AI weights inside the app at any time,
+      or remove all stored data permanently by clearing app storage or uninstalling AirTouch. Standard OS device backup (<code>android:allowBackup="true"</code>)
+      applies only if enabled in your Android system settings.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      AirTouch does not knowingly collect personal information from anyone, including children under the age of 13 or the applicable age of digital consent in your region.
+    </p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy if new features or permissions are introduced. Any revisions will update the Effective Date at the top of this page.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      For privacy questions or support regarding AirTouch, contact:
+      <a href="mailto:samsonthomasminithomas@gmail.com">samsonthomasminithomas@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
