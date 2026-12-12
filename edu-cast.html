@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Edu Cast (com.edu.cast)</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 { margin-top: 1.8rem; font-size: 1.2rem; color: var(--accent); }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    .meta { font-size: 0.92rem; color: var(--muted); border-bottom: 1px solid var(--border); padding-bottom: 16px; }
+    ul { padding-left: 20px; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; color: var(--text); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Edu Cast</h1>
+    <p class="meta">
+      <strong>App Name:</strong> Edu Cast &nbsp;|&nbsp;
+      <strong>Package ID:</strong> <code>com.edu.cast</code><br />
+      <strong>Effective Date:</strong> December 11, 2026 &nbsp;|&nbsp;
+      <strong>Contact:</strong> <a href="mailto:samsonthomasminithomas@gmail.com">samsonthomasminithomas@gmail.com</a>
+    </p>
+
+    <p>
+      <strong>Edu Cast</strong> is a classroom screen casting and remote Digital Board/TV control application built for
+      teachers and presenters. Your privacy is fundamental to our design: Edu Cast operates primarily over local
+      connections without requiring user accounts, analytics trackers, or advertising SDKs.
+    </p>
+
+    <h2>1. Information We Do Not Collect</h2>
+    <ul>
+      <li><strong>No Account or Identity Collection:</strong> Edu Cast does not require sign-up, login credentials, names, phone numbers, or personal profiles.</li>
+      <li><strong>No Advertising or Behavioral Tracking:</strong> Edu Cast contains zero third-party ad networks, analytics trackers, or cross-app tracking identifiers.</li>
+      <li><strong>No Location Tracking:</strong> Edu Cast does not request or collect GPS or network location data.</li>
+    </ul>
+
+    <h2>2. Screen Casting &amp; Classroom Data Flow</h2>
+    <ul>
+      <li><strong>User-Initiated Screen Capture (<code>MediaProjection</code>):</strong> When you start casting in Sender mode and confirm Android's system consent dialog, screen frames are encoded in real time (H.264) and streamed strictly to the paired Digital Board/TV over your chosen transport (Local Wi-Fi LAN, Hotspot, USB ADB Cable, Bluetooth RFCOMM, or an optional custom WebSocket relay URL that you provide). Frames are never stored, recorded, or uploaded to developer servers.</li>
+      <li><strong>Remote Control &amp; Annotations:</strong> Pointer coordinates, ink strokes, timer commands, volume/brightness levels, and trackpad gestures are transmitted transiently during active classroom sessions and are not persisted on external servers.</li>
+    </ul>
+
+    <h2>3. Permissions &amp; Sensitive APIs Used</h2>
+    <ul>
+      <li><strong>Foreground Services (<code>mediaProjection</code> &amp; <code>dataSync</code>):</strong> Required by Android to keep user-initiated screen casting active and to maintain the live class timer pill, laser pointer, blackout, and screen freeze overlays when switching apps on the Digital Board/TV.</li>
+      <li><strong>Accessibility Service (<code>BoardRemoteAccessibilityService</code>):</strong> Optional and disabled by default. Shown only after a clear in-app disclosure and enabled explicitly by the user in Android Accessibility Settings on the Digital Board/TV. Used solely to perform user-initiated remote clicks, drags/scrolls, pinch-to-zoom gestures, and Back/Home/Apps navigation from the paired controller. <strong>Edu Cast never reads, logs, captures, or transmits text, passwords, or window contents via the Accessibility API.</strong></li>
+      <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Optional on the Digital Board/TV to display the laser pointer, ink strokes, mouse arrow cursor, floating timer pill, blackout curtain, and frozen screen overlay above other apps during lessons.</li>
+      <li><strong>Launchable App List (<code>&lt;queries&gt;</code> MAIN/LAUNCHER):</strong> Used strictly on-device to populate the classroom app launcher and enforce the local Classroom Safety Policy that blocks opening payment, banking, and wallet apps. The installed app list is shared only between your paired controller and Digital Board/TV during an active session and is never sent to external servers.</li>
+      <li><strong>Bluetooth Connect (<code>BLUETOOTH_CONNECT</code>):</strong> Used only to connect to already-paired classroom devices over Bluetooth RFCOMM SPP.</li>
+      <li><strong>Modify System Settings &amp; Do Not Disturb (<code>WRITE_SETTINGS</code>, <code>ACCESS_NOTIFICATION_POLICY</code>):</strong> Optional and user-granted on the Digital Board/TV to adjust panel brightness and silence popups during lessons.</li>
+      <li><strong>Local Preferences (DataStore):</strong> Device display name, default role, restricted package rules, and salted SHA-256 policy PIN hashes are stored strictly locally on-device with Android cloud backup disabled (<code>allowBackup="false"</code>).</li>
+    </ul>
+
+    <h2>4. Cross-Network Relay Option</h2>
+    <p>
+      If you manually enter a custom <code>wss://</code> WebSocket relay URL under "Other Network (Relay)", encrypted session frames and commands travel through that relay endpoint using your Room Code so two devices on separate networks can communicate. Edu Cast does not operate any telemetry database behind that relay, and you can host your own relay on Google Cloud Run.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Edu Cast is designed as a presentation and classroom management tool for teachers, educators, and administrators. It does not knowingly collect personal information from children or any users.
+    </p>
+
+    <h2>6. Changes &amp; Contact</h2>
+    <p>
+      If we update this Privacy Policy, the new Effective Date will appear above. For privacy questions or support, contact:
+      <a href="mailto:samsonthomasminithomas@gmail.com">samsonthomasminithomas@gmail.com</a>.
+    </p>
+  </main>
+</body>
+</html>
